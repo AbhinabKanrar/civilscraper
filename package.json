@@ -1,0 +1,48 @@
+{
+  "name": "civilscraper",
+  "version": "1.0.0",
+  "description": "Compliance-first web scraping helper: detects anti-bot systems, respects robots.txt, and flags CAPTCHA/challenge pages — without evading them",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "int-test": "LIVE=1 node --test test/integration.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "web-scraping",
+    "anti-bot",
+    "bot-detection",
+    "cloudflare",
+    "datadome",
+    "akamai",
+    "perimeterx",
+    "captcha",
+    "recaptcha",
+    "hcaptcha",
+    "robots-txt",
+    "compliance",
+    "polite-scraping"
+  ],
+  "license": "MIT",
+  "author": "AbhinabKanrar",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AbhinabKanrar/civilscraper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AbhinabKanrar/civilscraper/issues"
+  },
+  "homepage": "https://github.com/AbhinabKanrar/civilscraper#readme"
+}
